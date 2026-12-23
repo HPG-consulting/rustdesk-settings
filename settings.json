@@ -2,6 +2,6 @@
   "version": 1,
   "config": "==Qfi0zbrIEdxRjYkJVbiZTUwZzKChEdroUOEhjeysyQxZUMNFjVWhWUwVmYzc0biojI5V2aiwiIiojIpBXYiwiI3ETMxIjOt92YucmbpRHb1NnbvN2ZwhmLkJnI6ISehxWZyJCLi02bj5yZulGdsV3cu92YnBHauQmciojI0N3boJye",
   "options": {
-    "verification-method": "use-both-passwords"
+    "verification-method": "use-permanent-password"
   }
 }
